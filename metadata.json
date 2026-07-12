@@ -1,0 +1,6 @@
+{
+  "name": "Stock Master",
+  "description": "अपनी दुकान का स्मार्ट मैनेजर - Inventory, Sales, Billing & Khata Ledger Management App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
